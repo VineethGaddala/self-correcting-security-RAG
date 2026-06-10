@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-groq
+langgraph
+langchain-chroma
+python-dotenv
+langchain_community
+langchain_text_splitters
+unstructured[all-docs]
+langchain-tavily	
